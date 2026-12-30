@@ -1,0 +1,5 @@
+PASS — javac compilation and execution completed with exit code 0.
+Book ID 101: Unknown / Unknown / 0.0
+Book ID 102: Java Programming / James Gosling / 650.5
+Book ID 103: Python Programming / Not Assigned / 0.0
+Book ID 104: Effective Java / Joshua Bloch / 0.0
